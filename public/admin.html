@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sulan – Admin</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="container">
+      <div class="logo">Sul<span>an</span> · Admin</div>
+      <nav>
+        <a href="/">Butik</a>
+        <a href="#" id="logout" style="display:none">Logga ut</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container admin-wrap">
+    <!-- Inloggning -->
+    <div class="login-box" id="loginBox">
+      <h3>Logga in</h3>
+      <p class="muted">Admin-token (demo: <code>sulan-admin</code>)</p>
+      <div class="field"><input id="token" placeholder="Admin-token" type="password"></div>
+      <button class="btn" id="loginBtn">Logga in</button>
+      <p class="muted" id="loginErr" style="color:var(--danger)"></p>
+    </div>
+
+    <!-- Panel -->
+    <div id="panel" style="display:none">
+      <div class="stats" id="stats"></div>
+      <h3>Inkommande beställningar</h3>
+      <p class="muted">Arbetsflöde: <b>NY</b> → beställ hos leverantör → markera <b>SKICKAD</b> → <b>LEVERERAD</b>.</p>
+      <div id="orders"></div>
+    </div>
+  </div>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "sulan",
+  "version": "1.0.0",
+  "description": "Sulan – beställningsplattform för premiumskor med dropship-flöde mot leverantör.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
